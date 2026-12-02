@@ -11,3 +11,4 @@ main = do
 	let tup = [(count x inputLines, x) | x <- check]
 	--take 3 (reverse(sort tup)) := tup is the list of tuples :: frequency x num; sort arranges it in ascending and then we reverse it (descending) and take the first 3 elements.
 	print (product (map snd (take 3 (reverse(sort tup)))))
+	print (product (map snd (take 3 (sort(tup)))))
