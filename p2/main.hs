@@ -4,7 +4,7 @@ import Data.List (elemIndex, delete)
 
 sum :: (Integral a) => [a] -> a
 sum (x:[]) = x
-sum (x : y : xs) = (if (y/=x) then mod (y-x) 6 else 6) + Main.sum (y : xs)
+sum (x : m@(y : xs)) = (if (y/=x) then mod (y-x) 6 else 6) + Main.sum (m) 
 
 maxList :: (Integral a) => a -> [a] -> [a]
 maxList x [] = [x]
