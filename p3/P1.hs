@@ -19,13 +19,13 @@ n ((x : xs) : ys)
   | diff x > 0 && diff x <= length ys && elem x (ys !! (diff x - 1)) = 1 + n (xs : ys)
   | otherwise = n (xs : ys)
 
+whole [] = []
+whole (x : xs) = (cross_nq x x) : whole xs 
+
 main :: IO ()
 main = do
   contents <- readFile "input_3.txt"
   let input = lines contents
   let indices = id_hash input
   print (indices)
-  let whole [] = []
-      whole (x : xs) = (cross_nq x x) : whole xs
-  
   print (n (whole indices))
