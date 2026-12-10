@@ -1,3 +1,5 @@
+module P1 where
+
 import Data.List (elemIndices, elemIndex )
 
 id_hash :: [String] -> [[Int]]
@@ -25,6 +27,5 @@ main = do
   print (indices)
   let whole [] = []
       whole (x : xs) = (cross_nq x x) : whole xs
-
-  print (n (whole indices))
   
+  print (n (whole indices))
